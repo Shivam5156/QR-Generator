@@ -1,0 +1,55 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #0347bd;
+
+}
+
+.qr-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.qr-card {
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  width: 350px;
+}
+
+.qr-card h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.qr-input {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.qr-input:focus {
+  border-color: #2563eb;
+}
+
+.qr-box {
+  margin-top: 25px;
+  background: white;
+  padding: 15px;
+  display: inline-block;
+  border-radius: 10px;
+}
